@@ -16,7 +16,7 @@ export const MissionBriefModal: React.FC<MissionBriefModalProps> = ({ isOpen, on
         <div className="flex items-center justify-between border-b border-slate-800 pb-4 mb-5">
           <div>
             <h2 className="text-xl font-bold font-arcade text-yellow-400">作戰手冊 BRIEFING</h2>
-            <p className="text-xs text-slate-400 mt-1 font-tech">1945 街機空戰復刻版·最高機密航空行動綱領</p>
+            <p className="text-xs text-slate-400 mt-1 font-tech">天際空軍街機空戰·最高機密航空行動綱領</p>
           </div>
           <button
             onClick={onClose}

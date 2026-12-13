@@ -352,7 +352,7 @@ export const ArcadeCabinet: React.FC<ArcadeCabinetProps> = ({
               CLASSIC SHOOT 'EM UP
             </span>
             <h1 className="text-xl md:text-2xl font-extrabold font-arcade text-yellow-400 tracking-wider drop-shadow-[0_4px_10px_rgba(250,204,21,0.4)]">
-              1945 AIR FORCE
+              SKYLINE AIR CORPS
             </h1>
             <p className="text-[11px] text-slate-400 font-tech">二戰街機空戰 · 復刻強化版</p>
           </div>

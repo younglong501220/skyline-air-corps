@@ -63,7 +63,7 @@ export default function App() {
             href="/"
             className="text-lg md:text-xl font-bold font-arcade tracking-tight text-yellow-400 hover:text-yellow-300 transition-colors"
           >
-            1945 AIR FORCE
+            SKYLINE AIR CORPS
           </a>
           <span className="hidden sm:inline-block text-xs text-slate-500 font-mono">
             v2.5 終極作戰
@@ -364,7 +364,7 @@ export default function App() {
 
       {/* Footer */}
       <footer className="border-t border-slate-800 py-4 text-center text-xs text-slate-500 font-tech">
-        1945 Air Force Arcade · 忠實還原二戰街機縱向射擊榮光 · 武器庫與技能系統 · 限時與連戰挑戰模式
+        Skyline Air Corps Arcade · 原創二戰風格街機縱向射擊 · 武器庫與技能系統 · 限時與連戰挑戰模式
       </footer>
 
       {/* Modals */}

@@ -1,5 +1,5 @@
 /**
- * 1945 Retro Arcade Web Audio Synthesizer Engine
+ * Skyline Retro Arcade Web Audio Synthesizer Engine
  * Enhanced with Weapon sounds (Laser, Missile, Rocket) and Active Skills FX
  */
 class SoundEngine {
