@@ -56,7 +56,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-tech selection:bg-yellow-500 selection:text-slate-950">
       {/* Top Bar Contract: Zone 1 (Wordmark) - Zone 2 (Clean Nav Links) - Zone 3 (1-2 Actions) */}
-      <header className="border-b border-slate-800 bg-slate-900/90 backdrop-blur sticky top-0 z-40 px-4 md:px-8 py-3.5 flex items-center justify-between">
+      <header className="border-b border-slate-800 bg-slate-900/90 backdrop-blur sticky top-0 z-40 px-4 md:px-8 py-3.5 flex flex-wrap gap-y-2 items-center justify-between">
         {/* Zone 1: Single text element Brand Wordmark */}
         <div className="flex items-center gap-2">
           <a
